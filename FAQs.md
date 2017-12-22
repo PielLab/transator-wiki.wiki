@@ -6,7 +6,9 @@ In case your sequence was not uploaded in proper FASTA format, the output page w
 
 # How can I convert my data into proper fasta format?
 
-You can convert your data into proper FASTA format using e.g. [MultiFasta builder](http://www.dnabaser.com/help/tools-converters/MultiFASTA Builder/index.htm) (batch conversion),[ReadSeq at EBI](http://www.ebi.ac.uk/Tools/sfc/readseq/) or [ReadSeq at NIH](http://www-bimas.cit.nih.gov/molbio/readseq/).
+You can convert your data into proper FASTA format using e.g. 
+[MultiFasta Builder](http://www.dnabaser.com/help/tools-converters/MultiFASTA%20Builder/index.html)
+(batch conversion), [ReadSeq at EBI](http://www.ebi.ac.uk/Tools/sfc/readseq/) or [ReadSeq at NIH](http://www-bimas.cit.nih.gov/molbio/readseq/).
 
 # Why is no structure displayed and how can I solve this problem?
 
