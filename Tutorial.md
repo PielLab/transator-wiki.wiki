@@ -11,11 +11,11 @@ _**Figure 4:** Example TransATor result._
 Below (Figure 5), the PKS annotation is displayed in the Viewer panel. The uploaded sequence is displayed as a line with annotations based on HMM models (boxes) being displayed below the line and FUZZPRO pattern (diamonds) -based annotation indicating absolute hydroxyl stereochemistry predictions on top of the line representing the sequence. Each annotation contains information on the enzymatic domain, its substrate specificity, e-value and localization within the input sequence. Hovering across the annotation will display this information. For KS sequences, the top five hits are displayed. While the structure is generated from the top hit only, it might be worthwhile comparing the e-values of the other hits and, if necessary, also take other monomers for the corresponding position in the predicted molecule into consideration. 
 
 [[https://github.com/PielLab/transator-wiki/blob/master/fig5.png]]
-_**Figure 5:** : Example TransATor result. TransATor-based PKS/NRPS annotation output._
+_**Figure 5:** Example TransATor result. TransATor-based PKS/NRPS annotation output._
 
 The Raw (Figure 6) panel display only the top five hits of the KS substrate prediction. The predicted structure can be used to dereplication studies, prioritization, in-silico annotation of known polyketides to orphan biosynthetic gene clusters and guide the isolation and structure elucidation process. 
 
 
 [[https://github.com/PielLab/transator-wiki/blob/master/fig6.png]]
 
-_**Figure 6:** : Example TransATor result. KS annotation panel._
+_**Figure 6:** Example TransATor result. KS annotation panel._
