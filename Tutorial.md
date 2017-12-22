@@ -4,6 +4,7 @@ Upload the protein sequence of your PKS of interest as a single FASTA file. Sequ
 _**Figure 3:** TransATor web interface. File upload._
 
 Figure 4 shows the output of the bacillaene trans-AT PKS as an example. On top the predicted polyketide core structure is displayed. For the predicted structure only the top HMM hit for the respective KS sequence is taken into consideration. The predicted chemical structure is shown as an image and can be exported in SMILE format. To estimate the level of confidence for each monomer assembled to the final predicted structure a grey scale is used for the structural representation of the predicted polyketide.
+
 [[https://github.com/PielLab/transator-wiki/blob/master/fig4.png]]
 _**Figure 4:** Example TransATor result._
 
