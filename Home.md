@@ -36,6 +36,10 @@ The Raw (Figure 6) panel display only the top five hits of the KS substrate pred
 
 _**Figure 6:** Example TransATor result. KS annotation panel._
 
+# Placement of TransATor into the landscape of bioinformatic tools
+
+TransATor is a genome mining tool designed for the structure prediction of trans-AT PKS derived polyketides. TransATor can be used for multiple scientific questions. First, transATor faciliates in-silico dereplication studies both on gene cluster and more importantly molecular level. TransATor can be used for the priorization for novel, unusual polyketide scaffolds and the in-silico linkage of orphan gene clusters to known polyketides. Most importantly, transATor was designed to guide the isolation and structure elucidation process of novel trans-AT PKS derived polyketides. Moreover, transATor can be used to generate and refine biosynthetic models,
+
 # FAQs
 
 ## Why does the output page remain blank?
@@ -68,3 +72,21 @@ You might be able to solve the problem by:
 * Uploading the complete PKS sequence.
 * Reorganizing the order of PKS enzymes in your fasta file with the help of the annotation panel
 * Removing the module(s) that cause(s) the error(s) and resubmitting your sequence
+
+# TransATor: What comes next?
+
+We recommend to spend some time on dereplication of the predicted structure. This can be achieved with databases such as: MarinLit, Reaxys, Chemspider, AntiMarin, Dictionary of natural products or related databases. Below, you can find an example output for bacillaene (database: dictionary of natural products): 
+
+[[https://github.com/PielLab/transator-wiki/blob/master/fig8.png]]
+[[https://github.com/PielLab/transator-wiki/blob/master/fig9.png]]
+
+After dereplication, the next step is prioritization. Once a polyketide is selected for isolation, you can guide your isolation process by mass, chemical composition, UV active residues, or moieties with characteristic NMR shifts. Finally, the predicted structure can guide you through the structure elucidation process.
+
+# How to cite transATor
+
+TransATor: A Genome Mining Tool for the Identification and Structure Prediction of Trans-AT PKS-Derived Polyketides
+Eric J. N. Helfrich, Reiko Ueoka, Pablo Moreno, Alon Dolev, Michael Rust, Roy A. Meoded, Agneya Bhushan, Rodrigo Costa, Muriel Gugger, Christoph Steinbeck, and Jörn Piel (submitted)
+
+# Contacts
+
+transATor was developed by [Eric Helfric](http://www.micro.biol.ethz.ch/people/person-detail.html?persid=193667), [Pablo Moreno](http://www.ebi.ac.uk/about/people/pablo-moreno) and Alon Dolev, within the groups of [Jörn Piel](http://www.micro.biol.ethz.ch/research/piel.html) at ETH Zurich, and [Christoph Steinbeck](http://www.ebi.ac.uk/about/people/christoph-steinbeck) at EBML-EBI and the Friedrich-Schiller University in Jena, respectively. 
